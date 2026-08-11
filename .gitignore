@@ -9,3 +9,7 @@ application-secrets.yml
 *.key
 logs/
 .DS_Store
+.vscode/
+.mvn/
+.cursor/
+
